@@ -1,0 +1,43 @@
+# Asset credits
+
+- 3D furniture and plants (`public/models`), wood and cloth textures, and skies (`public/hdri`): [Poly Haven](https://polyhaven.com), CC0. Compressed for the web.
+- `waternormals.webp`: from the [three.js](https://github.com/mrdoob/three.js) examples, MIT.
+- `marble.webp`, `terrazzo.webp`, buildings, city, fitted furniture and all stills in `public/posters`: made for this project.
+- `public/images`: [Unsplash](https://unsplash.com/license) photographs, listed by photo ID:
+
+- `residence-1.webp`: photo-1618221195710-dd6b41faaea6
+- `residence-1b.webp`: photo-1615874959474-d609969a20ed
+- `residence-1c.webp`: photo-1618219908412-a29a1bb7b86e
+- `residence-2.webp`: photo-1615529182904-14819c35db37
+- `residence-2b.webp`: photo-1616486338812-3dadae4b4ace
+- `residence-2c.webp`: photo-1617806118233-18e1de247200
+- `residence-3.webp`: photo-1567767292278-a4f21aa2d36e
+- `residence-3b.webp`: photo-1512918728675-ed5a9ecdebfd
+- `residence-3c.webp`: photo-1600489000022-c2086d79f9d4
+- `villa-1.webp`: photo-1613490493576-7fde63acd811
+- `villa-1b.webp`: photo-1613545325278-f24b0cae1224
+- `villa-1c.webp`: photo-1600210491892-03d54c0aaf87
+- `villa-2.webp`: photo-1600596542815-ffad4c1539a9
+- `villa-2b.webp`: photo-1600607687644-c7171b42498f
+- `villa-2c.webp`: photo-1560185127-6ed189bf02f4
+- `villa-3.webp`: photo-1600585154340-be6161a56a0c
+- `villa-3b.webp`: photo-1600607688969-a5bfcd646154
+- `villa-3c.webp`: photo-1600566753086-00f18fb6b3ea
+- `penthouse-1.webp`: photo-1600607687939-ce8a6c25118c
+- `penthouse-1b.webp`: photo-1600607687920-4e2a09cf159d
+- `penthouse-1c.webp`: photo-1600585152220-90363fe7e115
+- `penthouse-2.webp`: photo-1578683010236-d716f9a3f461
+- `penthouse-2b.webp`: photo-1600566752355-35792bedcfea
+- `penthouse-2c.webp`: photo-1616137466211-f939a420be84
+- `penthouse-3.webp`: photo-1616594039964-ae9021a400a0
+- `penthouse-3b.webp`: photo-1600210492486-724fe5c67fb0
+- `penthouse-3c.webp`: photo-1600607686527-6fb886090705
+- `commercial-1.webp`: photo-1431540015161-0bf868a2d407
+- `commercial-1b.webp`: photo-1486406146926-c627a92ad1ab
+- `commercial-2.webp`: photo-1497366811353-6870744d04b2
+- `commercial-2b.webp`: photo-1497366216548-37526070297c
+- `commercial-3.webp`: photo-1604328698692-f76ea9498e76
+- `commercial-3b.webp`: photo-1497366754035-f200968a6e72
+- `pool.webp`: photo-1571896349842-33c89424de2d
+- `gym.webp`: photo-1534438327276-14e5300c3a48
+- `spa.webp`: photo-1540555700478-4be289fbecef
